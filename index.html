@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d35">
+  <title>الجمل | شبكة خاصة</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">ج</span><div><strong>الجمل</strong><small>شبكتك الخاصة</small></div></div>
+    <button id="logoutBtn" class="quiet hidden">تسجيل خروج</button>
+  </header>
+  <main class="wrap">
+    <section id="authView" class="panel auth">
+      <h1>أهلاً بيك في الجمل</h1>
+      <p class="muted">نسخة بداية محلية للتجربة على هذا الجهاز.</p>
+      <div id="loginBox">
+        <label>كود العضوية<input id="loginCode" autocomplete="username" placeholder="مثال: JML-123456"></label>
+        <label>كلمة المرور<input id="loginPass" type="password" autocomplete="current-password" placeholder="كلمة المرور"></label>
+        <button id="loginBtn" class="primary">دخول</button>
+        <button id="showSignup" class="secondary">إنشاء حساب تجريبي</button>
+      </div>
+      <div id="signupBox" class="hidden">
+        <label>كود الدعوة<input id="inviteCode" placeholder="اكتب كود الدعوة"></label>
+        <label>اسم العضو<input id="newName" placeholder="اسمك"></label>
+        <label>كلمة المرور<input id="newPass" type="password" placeholder="أنشئ كلمة مرور"></label>
+        <button id="signupBtn" class="primary">إنشاء الحساب</button>
+        <button id="showLogin" class="secondary">رجوع لتسجيل الدخول</button>
+      </div>
+      <p id="authMessage" class="message" role="status"></p>
+      <p class="hint">كود الدعوة التجريبي لهذه النسخة: <b>JAMAL-7294</b></p>
+    </section>
+
+    <section id="feedView" class="hidden">
+      <div class="welcome panel">
+        <div><span class="muted">أهلاً بيك</span><h1 id="memberName"></h1><p class="muted">كود عضويتك: <b id="memberCode"></b></p></div>
+        <button id="copyCode" class="secondary">نسخ الكود</button>
+      </div>
+      <section class="panel">
+        <h2>منشور جديد</h2>
+        <textarea id="postText" rows="3" placeholder="اكتب حاجة تشاركها..."></textarea>
+        <label class="filepick">إضافة صورة أو فيديو <input id="postFile" type="file" accept="image/*,video/*"></label>
+        <button id="publishBtn" class="primary">نشر على هذا الجهاز</button>
+        <p class="hint">المنشورات والملفات هنا محلية على نفس الجهاز، وليست منشورة لأعضاء آخرين.</p>
+      </section>
+      <section><h2>المنشورات</h2><div id="posts"></div></section>
+    </section>
+  </main>
+  <footer>الجمل · نموذج أولي للتطوير</footer>
+  <script src="app.js"></script>
+</body>
+</html>

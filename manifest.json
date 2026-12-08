@@ -1,0 +1,11 @@
+{
+  "name": "الجمل - شبكة خاصة",
+  "short_name": "الجمل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f4f8",
+  "theme_color": "#101d35",
+  "description": "نموذج أولي محلي لشبكة الجمل"
+}
